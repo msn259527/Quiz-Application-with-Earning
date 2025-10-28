@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "387088388234",
+    "firebase_url": "https://quizapplicationwithearning-default-rtdb.firebaseio.com",
+    "project_id": "quizapplicationwithearning",
+    "storage_bucket": "quizapplicationwithearning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387088388234:android:090d807a9c1d59cd331d73",
+        "android_client_info": {
+          "package_name": "com.example.earningapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1JMgDxpZZB_L27lBBYe0Lr8ZmX5RwzNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
